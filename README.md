@@ -3,12 +3,12 @@
 </div>
 
 ### Contacts:
-💬: [Telegram](https://t.me/wibbleydock/)  
-📧: wibbleydock@yandex.ru
+💬: [Telegram](https://t.me/a1exppv/)  
+📧: a1exppv@icloud.com
 
 ### About me:
 - Studying at ITMO University, Software Engineering, 4 year
-- [LinkedIn](https://www.linkedin.com/in/alexey-popov-68a5a4331/)
+- [LinkedIn](https://www.linkedin.com/in/alexey-p-96348a407/)
 - SBD Total @90kg bw: 525kg
 
 ---
