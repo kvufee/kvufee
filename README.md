@@ -9,7 +9,7 @@
 ### About me:
 - Studying at ITMO University, Software Engineering, 4 year
 - [LinkedIn](https://www.linkedin.com/in/alexey-p-96348a407/)
-- SBD Total @90kg bw: 525kg
+- SBD Total @90kg bw: 530kg
 
 ---
 
